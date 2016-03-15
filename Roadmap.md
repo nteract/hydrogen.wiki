@@ -10,7 +10,7 @@ We've got a lot of packages within the nteract org that are being used to [build
 * [ ] pure javascript, no reliance on jupyter tooling 
       * [ ] only protocols, formats, and paths - we want it to work by installing straight from Atom and never have to tell people to run `atom .` from the terminal again
       * [ ] rely on other npm packages within nteract (or elsewhere) to reduce code duplication and keep things as simple as possible
-      * [x] use [jmp](https://github.com/n-riesco/jmp) for the kernel messaging
+      * [x] ~~use [jmp](https://github.com/n-riesco/jmp) for the kernel messaging~~
       * [ ] use [transformime](https://github.com/nteract/transformime) (@n-riesco interested in working on this item)
 
 Please, update this wiki page if you intend to work on any of the above items.
