@@ -20,3 +20,11 @@ Please, update this wiki page if you intend to work on any of the above items.
 # Some Ideas
 
 * Add a console to make execution request to the running kernel.
+
+# Will's branches
+
+There are three branches with Will's work to add some features to Hydrogen:
+
+* [x] ~~[jmp](https://github.com/nteract/hydrogen/tree/jmp)~~ (already implemented)
+* [ ] [rich-completions](https://github.com/nteract/hydrogen/tree/rich-completions) (See also https://github.com/jupyter/jupyter_client/issues/51 )
+* [ ] [plugin-api](https://github.com/nteract/hydrogen/tree/plugin-api)
