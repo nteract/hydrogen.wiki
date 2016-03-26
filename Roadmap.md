@@ -20,6 +20,7 @@ Please, update this wiki page if you intend to work on any of the above items.
 # Some Ideas
 
 * Add a console to make execution request to the running kernel.
+* Add the ability to define code cells similar to the jupyter notebook.
 
 # Will's branches
 
