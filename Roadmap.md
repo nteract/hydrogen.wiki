@@ -8,15 +8,15 @@ We've got a lot of packages within the nteract org that are being used to [build
 
 - [ ] write tests and aim for stability
 - [ ] switching to async by default where possible
-      - [ ] use promises
-      - [ ] use observables
-      - [ ] use [enchannel-zmq-backend](https://github.com/nteract/enchannel-zmq-backend) for the kernel messaging
+    - [ ] use promises
+    - [ ] use observables
+    - [ ] use [enchannel-zmq-backend](https://github.com/nteract/enchannel-zmq-backend) for the kernel messaging
 - [ ] pure javascript, no reliance on jupyter tooling 
-      - [ ] only protocols, formats, and paths - we want it to work by installing straight from Atom
-      - [ ] rely on other npm packages within nteract (or elsewhere) to reduce code duplication and keep things as simple as possible
-      - [x] ~~use [jmp](https://github.com/n-riesco/jmp) for the kernel messaging~~
-      - [x] ~~use [transformime](https://github.com/nteract/transformime)~~
-      - [ ] use [kernelspecs](https://github.com/nteract/kernelspecs)
+    - [ ] only protocols, formats, and paths - we want it to work by installing straight from Atom
+    - [ ] rely on other npm packages within nteract (or elsewhere) to reduce code duplication and keep things as simple as possible
+    - [x] ~~use [jmp](https://github.com/n-riesco/jmp) for the kernel messaging~~
+    - [x] ~~use [transformime](https://github.com/nteract/transformime)~~
+    - [ ] use [kernelspecs](https://github.com/nteract/kernelspecs)
 
 
 Please, update this wiki page if you intend to work on any of the above items.
