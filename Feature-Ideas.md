@@ -36,3 +36,19 @@ Each idea links back to the original issue posted on our GitHub.
 - This adds the ability to render outputs from imported .ipynb files.
 ### [Add Folding to Results](https://github.com/nteract/hydrogen/issues/1483)
 - This adds the ability to fold inline result views.
+### [Change Result](https://github.com/nteract/hydrogen/issues/1332)
+- This adds the ability to see which code belongs to which result.
+- This adds the ability to see execution order of results
+### [Save Output Area View Type](https://github.com/nteract/hydrogen/issues/1327)
+- This adds the ability to remember which view you were using.
+- This adds the ability to select a default output area view type.
+### [Autoscroll History](https://github.com/nteract/hydrogen/issues/1312)
+- This adds the ability to autoscroll the history view in the output area.
+### [Copy List](https://github.com/nteract/hydrogen/issues/1311)
+- This adds the ability to copy text from the list view in the output area.
+### [Fix Autocomplete](https://github.com/nteract/hydrogen/issues/1198)
+- This adds the ability to hit enter after a semicolon in JS or TS.
+### [Multiple Selections](https://github.com/nteract/hydrogen/issues/1194)
+- This adds the ability to run multiple selections at once.
+### [Run All for Markdown](https://github.com/nteract/hydrogen/issues/1165)
+- This adds the ability to run all code blocks inside markdown files.
