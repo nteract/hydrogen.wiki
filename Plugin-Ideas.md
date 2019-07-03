@@ -20,6 +20,7 @@ Check out some [examples](https://nteract.gitbooks.io/hydrogen/#plugins-for-hydr
 - Complements [Error Highlighting](#error-highlighting)
 ### [Code History Dock](https://github.com/nteract/hydrogen/issues/1612)
 - This adds the ability to see which code has been run.
+- Same as [Feature Idea](https://github.com/nteract/hydrogen/wiki/Feature-Ideas#code-history-dock)
 ### [Bind Shells to Editor Tabs](https://github.com/nteract/hydrogen/issues/1482)
 - This adds the ability to open up (ex:Python) shell panes in the text editor.
 ### [Direct Output Types to Different Panes](https://github.com/nteract/hydrogen/issues/1358)
