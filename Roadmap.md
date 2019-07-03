@@ -1,5 +1,5 @@
 ---
-> THIS PAGE IS CURRENTLY UNMAINTAINED
+> THIS PAGE IS MAY NOT ALWAYS BE UP TO DATE
 ---
 
 To all collaborators, :tada: welcome to the nteract party! :tada: @willwhitney has transferred ownership of hydrogen to the collective code constructors of nteract.
