@@ -1,7 +1,18 @@
 ---
 > THIS PAGE IS MAY NOT ALWAYS BE UP TO DATE
 ---
-# 💡 Ideas For Plugins
+**Don't know what to build? Want to give back to the Hydrogen community? Want to enhance the Hydrogen ecosystem?**
+
+Help users of Hydrogen with features *they want* and have requested! 
+
+Each idea links back to the original issue posted on our GitHub.
+
+**Unaware of what Plugins are capable of?**
+
+Check out some [examples](https://nteract.gitbooks.io/hydrogen/#plugins-for-hydrogen), and our [Plugin API](https://nteract.gitbooks.io/hydrogen/docs/PluginAPI.html)!
+
+---
+## 💡 Ideas For Plugins
 ### [Clickable Stack Trace](https://github.com/nteract/hydrogen/issues/1695)
 - This adds to ability to jump to file/line from a stacktrace.
 - Complements [Error Highlighting](#error-highlighting)
