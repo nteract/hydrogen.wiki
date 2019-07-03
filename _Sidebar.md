@@ -1,1 +1,1 @@
-# [💡 Ideas For Plugins](https://github.com/nteract/hydrogen/wiki/Plugin-Ideas)
+### [💡 Ideas For Plugins](https://github.com/nteract/hydrogen/wiki/Plugin-Ideas)
