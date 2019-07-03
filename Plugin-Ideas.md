@@ -1,5 +1,7 @@
 ---
 > THIS PAGE IS MAY NOT ALWAYS BE UP TO DATE
+>
+> Check [our issues](https://github.com/nteract/hydrogen/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22plugin-idea+%3Abulb%3A%22) for up to date version.
 ---
 **Don't know what to build? Want to give back to the Hydrogen community? Want to enhance the Hydrogen ecosystem?**
 
