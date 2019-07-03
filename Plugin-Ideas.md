@@ -1,3 +1,6 @@
+---
+> THIS PAGE IS MAY NOT ALWAYS BE UP TO DATE
+---
 # 💡 Ideas For Plugins
 ### [Clickable Stack Trace](https://github.com/nteract/hydrogen/issues/1695)
 - This adds to ability to jump to file/line from a stacktrace.
