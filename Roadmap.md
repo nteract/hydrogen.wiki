@@ -10,26 +10,19 @@ We've got a lot of packages within the nteract org that are being used to [build
 - [ ] switching to async by default where possible
     - [ ] use promises
     - [ ] use observables
-    - [ ] use [enchannel-zmq-backend](https://github.com/nteract/nteract/tree/master/packages/enchannel-zmq-backend) for the kernel messaging
+    - [ ] use [enchannel-zmq-backend](https://github.com/nteract/nteract/tree/master/packages/enchannel-zmq-backend) or similar for the kernel messaging
 - [ ] pure javascript, no reliance on jupyter tooling 
     - [ ] only protocols, formats, and paths - we want it to work by installing straight from Atom
     - [ ] rely on other npm packages within nteract (or elsewhere) to reduce code duplication and keep things as simple as possible
-    - [x] ~~use [jmp](https://github.com/n-riesco/jmp) for the kernel messaging~~
-    - [x] ~~use [transformime](https://github.com/nteract/transformime)~~
-    - [ ] use [kernelspecs](https://github.com/nteract/kernelspecs)
-
+- [ ] migrate to TypeScript
 
 Please, update this wiki page if you intend to work on any of the above items.
 
 # Some Ideas
 
 - [ ] Add a console to make execution request to the running kernel.
-- [x] Add the ability to define code cells similar to the jupyter notebook.
+- [ ] Add ability for raw cells
 
 # Will's branches
 
-There are three branches with Will's work to add some features to Hydrogen:
-
-- [x] ~~[jmp](https://github.com/nteract/hydrogen/tree/jmp)~~ (already implemented)
 - [ ] [rich-completions](https://github.com/nteract/hydrogen/tree/rich-completions) (See also https://github.com/jupyter/jupyter_client/issues/51 )
-- [ ] [plugin-api](https://github.com/nteract/hydrogen/tree/plugin-api)
