@@ -52,3 +52,7 @@ Each idea links back to the original issue posted on our GitHub.
 - This adds the ability to run multiple selections at once.
 ### [Run All for Markdown](https://github.com/nteract/hydrogen/issues/1165)
 - This adds the ability to run all code blocks inside markdown files.
+### [Open Output Area in New Window](https://github.com/nteract/hydrogen/issues/1106)
+- This adds the ability to open the output area in a separate window.
+### [Connect to Existing Kernel on Run](https://github.com/nteract/hydrogen/issues/1100)
+- This adds the ability to connect to existing kernels instead of starting a new one.
