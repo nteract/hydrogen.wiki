@@ -35,5 +35,6 @@ Check out some [examples](https://nteract.gitbooks.io/hydrogen/#plugins-for-hydr
 - Same as [Feature Idea](https://github.com/nteract/hydrogen/wiki/Feature-Ideas#highlight-current-cell)
 ### [Define Watches Inline](https://github.com/nteract/hydrogen/issues/614)
 - This adds the ability to save and add watches inline.
+- Same as [Feature Idea](https://github.com/nteract/hydrogen/wiki/Feature-Ideas#define-watches-inline)
 ### [Error Highlighting](https://github.com/nteract/hydrogen/issues/87)
 - This adds the ability to see visually what line caused an error.
