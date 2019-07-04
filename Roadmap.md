@@ -18,11 +18,6 @@ We've got a lot of packages within the nteract org that are being used to [build
 
 Please, update this wiki page if you intend to work on any of the above items.
 
-# Some Ideas
-
-- [ ] Add a console to make execution request to the running kernel.
-- [ ] Add ability for raw cells
-
 # Will's branches
 
 - [ ] [rich-completions](https://github.com/nteract/hydrogen/tree/rich-completions) (See also https://github.com/jupyter/jupyter_client/issues/51 )
