@@ -56,3 +56,19 @@ Each idea links back to the original issue posted on our GitHub.
 - This adds the ability to open the output area in a separate window.
 ### [Connect to Existing Kernel on Run](https://github.com/nteract/hydrogen/issues/1100)
 - This adds the ability to connect to existing kernels instead of starting a new one.
+### [Export Output Area](https://github.com/nteract/hydrogen/issues/1080)
+- This adds the ability to export the output area to html or pdf for printing/viewing.
+### [Collapsing Stacktrace](https://github.com/nteract/hydrogen/issues/952)
+- This adds the ability to collapse stacktraces in multiline results.
+### [Support %load](https://github.com/nteract/hydrogen/issues/924)
+- This adds the ability to load in files and overwrite cell content.
+### [Run Cell Button](https://github.com/nteract/hydrogen/issues/896)
+- This adds the ability to use a visual component for running cells.
+### [Themed Stacktrace](https://github.com/nteract/hydrogen/issues/894)
+- This adds the ability to customize stacktrace to your atom theme.
+### [Highlight Current Cell](https://github.com/nteract/hydrogen/issues/822)
+- This adds the ability to see which cell you are currently inside of.
+- Same as [Plugin Idea](https://github.com/nteract/hydrogen/wiki/Plugin-Ideas#highlight-current-cell)
+### [Define Watches Inline](https://github.com/nteract/hydrogen/issues/614)
+- This adds the ability to save and add watches inline.
+- Same as [Plugin Idea](https://github.com/nteract/hydrogen/wiki/Plugin-Ideas#define-watches-inline)
