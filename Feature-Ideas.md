@@ -10,7 +10,7 @@ Help users of Hydrogen with features *they want* and have requested!
 Each idea links back to the original issue posted on our GitHub.
 
 ---
-## 🌟 Ideas For Feature
+## 🌟 Ideas For Features
 ### [Custom Transforms](https://github.com/nteract/hydrogen/issues/1697)
 - This adds to ability to render custom results.
 ### [Add Output to Export Notebook](https://github.com/nteract/hydrogen/issues/1503)
