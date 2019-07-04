@@ -32,6 +32,7 @@ Check out some [examples](https://nteract.gitbooks.io/hydrogen/#plugins-for-hydr
 - This adds the ability to save a kernel and load it without having to rerun your code.
 ### [Highlight Current Cell](https://github.com/nteract/hydrogen/issues/822)
 - This adds the ability to see which cell you are currently inside of.
+- Same as [Feature Idea](https://github.com/nteract/hydrogen/wiki/Feature-Ideas#highlight-current-cell)
 ### [Define Watches Inline](https://github.com/nteract/hydrogen/issues/614)
 - This adds the ability to save and add watches inline.
 ### [Error Highlighting](https://github.com/nteract/hydrogen/issues/87)
