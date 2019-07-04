@@ -72,3 +72,11 @@ Each idea links back to the original issue posted on our GitHub.
 ### [Define Watches Inline](https://github.com/nteract/hydrogen/issues/614)
 - This adds the ability to save and add watches inline.
 - Same as [Plugin Idea](https://github.com/nteract/hydrogen/wiki/Plugin-Ideas#define-watches-inline)
+### [Interrupt Windows Kernel](https://github.com/nteract/hydrogen/issues/597)
+- This adds the ability to interrupt kernels on windows.
+### [Matplotlib Save Image](https://github.com/nteract/hydrogen/issues/245)
+- This adds the ability to save an image on right-click, could potentially support many transforms.
+### [Visual of Code Executed](https://github.com/nteract/hydrogen/issues/130)
+- This adds the ability to see which code has been executed.
+### [Dynamic Kernel Runtimes](https://github.com/nteract/hydrogen/issues/35)
+- This adds the ability to track changes in the kernel runtimes and updates our runtimes.
