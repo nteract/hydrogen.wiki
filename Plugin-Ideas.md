@@ -40,3 +40,5 @@ Check out some [examples](https://nteract.gitbooks.io/hydrogen/#plugins-for-hydr
 - This adds the ability to see code execution progress.
 ### [Error Highlighting](https://github.com/nteract/hydrogen/issues/87)
 - This adds the ability to see visually what line caused an error.
+### [Variable Inspector](https://github.com/nteract/hydrogen/issues/64)
+- This adds the ability to see variables and their values.
