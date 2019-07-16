@@ -60,8 +60,6 @@ Each idea links back to the original issue posted on our GitHub.
 - This adds the ability to export the output area to html or pdf for printing/viewing.
 ### [Collapsing Stacktrace](https://github.com/nteract/hydrogen/issues/952)
 - This adds the ability to collapse stacktraces in multiline results.
-### [Support %load](https://github.com/nteract/hydrogen/issues/924)
-- This adds the ability to load in files and overwrite cell content.
 ### [Run Cell Button](https://github.com/nteract/hydrogen/issues/896)
 - This adds the ability to use a visual component for running cells.
 ### [Themed Stacktrace](https://github.com/nteract/hydrogen/issues/894)
