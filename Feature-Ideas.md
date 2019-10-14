@@ -24,16 +24,10 @@ Each idea links back to the original issue posted on our GitHub.
 - This adds the ability to disable Hydrogen Tooltips.
 ### [Watches Support For Plugins](https://github.com/nteract/hydrogen/issues/1568)
 - This adds the ability for plugins to detect or intercept watches.
-### [Syntax Highlight Watches](https://github.com/nteract/hydrogen/issues/1558)
-- This adds the ability for watches to support syntax highlighting.
-### [Autocomplete Watches Code](https://github.com/nteract/hydrogen/issues/1557)
-- This adds the ability to autocomplete code in the watches pane.
 ### [Support Multi-Panes for Output Area](https://github.com/nteract/hydrogen/issues/1539)
 - This adds the ability to see output while working with multiple files.
 ### [Validate JSON from Settings](https://github.com/nteract/hydrogen/issues/1506)
 - This adds the ability to clean input from the settings and eliminate potential bugs.
-### [Import Outputs from Notebook](https://github.com/nteract/hydrogen/issues/1502)
-- This adds the ability to render outputs from imported .ipynb files.
 ### [Add Folding to Results](https://github.com/nteract/hydrogen/issues/1483)
 - This adds the ability to fold inline result views.
 ### [Change Result](https://github.com/nteract/hydrogen/issues/1332)
