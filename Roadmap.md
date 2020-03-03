@@ -13,9 +13,9 @@ We've got a lot of packages within the nteract org that are being used to [build
 - [ ] pure javascript, no reliance on jupyter tooling 
     - [ ] only protocols, formats, and paths - we want it to work by installing straight from Atom
     - [ ] rely on other npm packages within nteract (or elsewhere) to reduce code duplication and keep things as simple as possible
-    - [ ] use [`enchannel-zmq-backend`](https://github.com/nteract/nteract/tree/master/packages/enchannel-zmq-backend) instead of `jmp`
+    - [x] ~~use [`enchannel-zmq-backend`](https://github.com/nteract/nteract/tree/master/packages/enchannel-zmq-backend) instead of `jmp`~~ discarded; see [here](https://github.com/nteract/hydrogen/pull/1846#issuecomment-586414264) for details
     - [ ] use [`rx-jupyter`](https://github.com/nteract/nteract/tree/master/packages/rx-jupyter) instead of `@jupyterlab/services`
-- [ ] migrate to TypeScript
+- [ ] migrate to TypeScript ?
 
 Please, update this wiki page if you intend to work on any of the above items.
 
